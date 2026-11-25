@@ -1,0 +1,12 @@
+단위: U13 (계좌)
+회차: r3 (리베이스 뒤 통합 리뷰 2회차)
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u13
+기반: 1635568f3ae8c1e7c67082a064e3ddd5e6a98131
+검토 대상 HEAD: 750849b3bb08af924055524223f355a8b87530d8
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U13/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U13/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U13/review-r2.json
+앞 회차 HEAD: 1ca7f8cc906dfb4f56751414b926ef71752884f8
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U13/review-r3.json에 써 주세요.
+r2 major 수정: add와 import가 계좌를 검사하는 buildTransaction을 공유하고 edit는 계좌 변경을 검사합니다. CLI와 저장소의 거래 쓰기 경로를 확인해 같은 문제의 다른 경로는 발견하지 않았습니다.
+CSV 테스트: 등록된 계좌의 왕복과 미등록 계좌 및 삭제된 기본 계좌의 행 오류를 검증합니다. 일반 실행과 dry-run에서 파일 보존을 확인했습니다. npm test 218개 통과.
