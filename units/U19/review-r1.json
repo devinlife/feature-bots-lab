@@ -1,0 +1,22 @@
+{
+  "findings": [
+    {
+      "severity": "minor",
+      "file": "src/backup.js:80",
+      "text": "listBackups의 statSync가 오류 처리 밖이라, 읽기 권한만 있고 실행(탐색) 권한이 없는 백업 폴더(chmod 600)에서 backup --list를 하면 `오류: …` 한 줄 대신 Error: EACCES 스택이 그대로 나옵니다(확인함, 종료 1). readdirSync처럼 감싸 DataError(`백업 폴더를 읽을 수 없습니다: …` 등)로 바꾸세요.",
+      "previous": null
+    },
+    {
+      "severity": "minor",
+      "file": "src/commands/restore.js:34",
+      "text": "지금 데이터 파일이 깨져 있으면 --yes를 붙여도 restore가 `오류: 데이터 파일을 읽을 수 없습니다`로 끝나, 백업이 가장 필요한 상황에서 파일을 손으로 옮겨야 합니다. 플랜의 '정한 것'을 따른 동작이므로 코드 수정 요구가 아니라 owner가 볼 항목입니다.",
+      "previous": null
+    },
+    {
+      "severity": "minor",
+      "file": "src/backup.js:73",
+      "text": "같은 초의 일련번호에 BigInt를 쓸 필요가 없습니다. `number: Number(number)`로 두고 정렬을 `b.number - a.number`로 줄이세요.",
+      "previous": null
+    }
+  ]
+}

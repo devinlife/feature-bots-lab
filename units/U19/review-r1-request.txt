@@ -1,0 +1,9 @@
+단위 U19, 리뷰 r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u19
+기반: 40dfe46adfc67a9893ac070e143a92f783bef9fc
+검토 대상 HEAD: d084c219920edad2399f7bc92e189884ce43bd8b
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U19/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U19/plan.md
+플랜의 재사용 원칙에 따라 --json/--list 검증을 options.js로 옮겨 undo와 backup이 함께 사용합니다.
+점검표 확인과 임시 폴더 CLI 점검 완료. 네 커밋 모두 npm test를 통과했습니다.
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U19/review-r1.json에 쓰고 이 대화로 답해주세요.

@@ -1,0 +1,5 @@
+단위: U19
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U19/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U19/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U19/log.md
+커밋 4개. plan.md의 점검 항목으로 리뷰 전에 스스로 점검하세요.

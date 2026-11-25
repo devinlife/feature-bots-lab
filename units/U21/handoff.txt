@@ -1,0 +1,5 @@
+단위: U21
+request: /Users/watson/dev-workspace/feature-bots-lab/units/U21/request.md
+plan: /Users/watson/dev-workspace/feature-bots-lab/units/U21/plan.md
+log: /Users/watson/dev-workspace/feature-bots-lab/units/U21/log.md
+플랜의 커밋 3개를 순서대로 구현하고, 점검 항목으로 스스로 점검한 뒤 Reviewer에게 넘긴다.

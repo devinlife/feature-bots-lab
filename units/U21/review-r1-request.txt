@@ -1,0 +1,10 @@
+단위 U21, 리뷰 r1
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u21
+기반 (git merge-base main HEAD) 40dfe46adfc67a9893ac070e143a92f783bef9fc
+검토 대상 HEAD 3038e9aa1c88a14c02120615dd1c1401066bff33
+요청서 /Users/watson/dev-workspace/feature-bots-lab/units/U21/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U21/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U21/review-r1.json에 써 주세요.
+
+플랜의 세 커밋을 순서대로 완료했습니다. 커밋별 npm test 257회, 261회, 265회 통과. 임시 데이터로 serve를 띄우고 curl에서 200 및 400 HTML, 360px Chrome에서 JavaScript를 끈 상태의 표 가로 스크롤과 본문 폭을 확인했습니다.
+월 입력이 지원하는 양끝 0000-01 및 9999-12에서는 유효한 이웃 달 링크만 표시합니다.
