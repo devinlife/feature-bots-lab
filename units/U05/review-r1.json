@@ -1,0 +1,4 @@
+{"findings":[
+{"severity":"minor","file":"test/add.test.js:156","text":"add의 잘못된 --date 사례는 assertUsageError로만 확인해 종료 코드와 사용법 줄은 보지만, 새 오류 문구(`날짜는 YYYY-MM-DD·MM-DD·M/D·오늘·어제·그제 중 하나의 있는 날이어야 합니다: <입력>`)는 어떤 테스트도 확인하지 않는다(list의 새 문구는 정확히 비교한다). 잘못된 --date 한 사례는 stderr 전체를 비교한다.","previous":null},
+{"severity":"minor","file":"src/input.js:25","text":"코드베이스는 문구 조합에 템플릿 리터럴을 쓰는데 새 코드의 일부만 `+` 연결을 쓴다. src/input.js:25, test/input.test.js:50, test/input.test.js:80을 템플릿 리터럴로 바꾼다.","previous":null}
+]}

@@ -1,0 +1,6 @@
+단위: U05 날짜와 금액 입력 편의
+request: /Users/watson/dev-workspace/feature-bots-lab/units/U05/request.md
+plan: /Users/watson/dev-workspace/feature-bots-lab/units/U05/plan.md
+log: /Users/watson/dev-workspace/feature-bots-lab/units/U05/log.md
+
+plan.md의 커밋 2개를 차례로 구현하고, 점검 항목으로 스스로 점검한 뒤 Reviewer에게 넘겨 주세요.
