@@ -1,0 +1,15 @@
+단위: U15
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u15
+기반: 40dfe46adfc67a9893ac070e143a92f783bef9fc
+검토 대상 HEAD: 48fa83fbb43aef1e3ac9a15316b871335fe76776
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U15/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U15/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U15/review-r1.json
+앞 회차 HEAD: 11ddc228043dd225297b70e396880dedeecabeaf
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U15/review-r2.json에 써 주세요.
+r1 major 반영: 기본값과 다른 계좌와 같은 시작·끝 달을 지정해 저장한 규칙, 성공 문구, 대상 달에 같은 계좌로 생성된 거래를 테스트합니다.
+r1 minor 반영: parseDay를 src/input.js로 이동하고 금액·번호 위치 인자와 태그 배열 검사를 공용화했습니다. import 따옴표를 맞췄습니다.
+parseEntryOptions에 태그 파싱을 포함한다는 플랜과 기존 add의 오류 검사 순서를 함께 지키기 위해 beforeTags를 유지했습니다.
+플랜 밖: 데이터 손실 방지 — 다음 규칙 번호를 안전하게 증가시킬 수 없으면 추가를 중단하는 기존 검사를 유지했습니다.
+npm test 271개 통과. 공용 위치 인자 파서를 쓰는 7개 명령에서 빠진 인자·값, 남는 인자, 모르는 옵션의 종료 2를 직접 확인했습니다.

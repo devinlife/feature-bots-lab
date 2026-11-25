@@ -1,0 +1,4 @@
+{"findings":[
+{"severity":"minor","file":"src/recurring.js:22","text":"(owner 확인용, 수정 요청 아님) 요청 밖 한도 검사(`다음 반복 규칙 번호를 저장할 수 없습니다`, 테스트 test/recurring.test.js:126 부근)가 남아 있다. Implementer는 데이터 손실 방지를 이유로 유지했다. 데이터 파일 보호 예외에 해당해 빼라고 하지 않으며, 남길지는 owner가 정한다.","previous":1},
+{"severity":"minor","file":"src/store.js:199","text":"이번에 뺀 `isStringArray`(77행 부근)와 같은 문자열 배열 검사가 categories 검증에 그대로 있다. `!TYPES.every((type) => isStringArray(categories?.[type]))`로 바꾼다.","previous":3}
+]}

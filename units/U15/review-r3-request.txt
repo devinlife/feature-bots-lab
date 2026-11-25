@@ -1,0 +1,14 @@
+단위: U15
+회차: r3 (main 리베이스 충돌 검토 1회차)
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u15
+기반: fe1dd84d13286614b56500cc77ed56d81718bb65
+검토 대상 HEAD: 821b5b18f5e16fe5e97624347763b460337b432a
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U15/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U15/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U15/review-r2.json
+앞 회차 HEAD: 48fa83fbb43aef1e3ac9a15316b871335fe76776
+리베이스 직전 HEAD: 6ecdba6 (r2 minor 문자열 배열 검사를 공용화한 커밋 포함)
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U15/review-r3.json에 써 주세요.
+src/input.js에서 main의 formatLocalDateTime import와 U15의 EXPENSE·unexpectedArgument import를 함께 살렸습니다. src/options.js에서 main의 validateListJson과 U15의 하위 명령 flags·repeatable 지원을 함께 살렸습니다.
+npm test 288개가 통과했습니다. 반복 규칙과 생성 거래의 백업·복원, 복원 후 이미 적용한 달의 중복 방지, backup·undo의 --json 사용법 오류를 임시 데이터로 확인했습니다.
+플랜 밖: 데이터 손실 방지 — 규칙 추가 시 다음 규칙 번호를 안전하게 증가시킬 수 없으면 중단하는 검사를 유지했습니다.

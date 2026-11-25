@@ -1,0 +1,11 @@
+단위 U21, 리뷰 r3 (리베이스 충돌 후 1회차)
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u21
+기반 (git merge-base main HEAD) fe1dd84d13286614b56500cc77ed56d81718bb65
+검토 대상 HEAD 8c3271443448b91e0345b0845b831e5c5264462e
+요청서 /Users/watson/dev-workspace/feature-bots-lab/units/U21/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U21/plan.md
+앞 회차 리뷰 /Users/watson/dev-workspace/feature-bots-lab/units/U21/review-r2.json
+앞 회차 HEAD 6a51aba67e7109841d7970c0aeb55a68dc07bb7c
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U21/review-r3.json에 써 주세요.
+
+백업 기능이 들어간 main 위로 리베이스했습니다. src/format.js에서는 백업의 formatLocalDateTime과 U21의 NO_TRANSACTIONS를 모두 유지했습니다. test/format.test.js에서는 두 포맷 함수의 import와 검증을 유지했습니다. range-diff로 두 충돌 해결 이외의 패치가 같은 것을 확인했습니다. npm test 282개 통과. r2의 지출 분류 빈 상태 문구는 플랜대로 유지했습니다.
