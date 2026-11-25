@@ -1,0 +1,12 @@
+단위: U06 거래 수정과 삭제
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u06
+기반: 15a853c3cbb8da07cc89f411c74f8df27a6df9b9
+검토 대상 HEAD: 01d619422590c6a4a885d6aeeb8eb27c1de191d4
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U06/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U06/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U06/review-r1.json
+앞 회차 HEAD: 242692265aeef8912128fa1e4c58abeb51e27928
+변경: 기본값과 다른 날짜·유형, 비어 있지 않은 메모가 있는 거래에 --category만 지정하고 저장값 전체와 확인 줄을 검사하는 테스트를 추가했습니다. npm test 73개 통과.
+개행 관련 minor는 add 출력의 바이트 단위 호환을 요구하는 플랜에 따라 남겼습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U06/review-r2.json에 써 주세요.

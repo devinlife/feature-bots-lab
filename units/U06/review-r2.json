@@ -1,0 +1,1 @@
+{"findings":[{"severity":"minor","file":"src/transaction.js:6","text":"분류나 메모에 개행이 있으면 add·edit·rm의 확인 줄이 여러 줄이 되어 '확인 줄 한 줄'(완료 조건, 점검 항목)과 어긋난다. add에 원래 있던 동작이다. describeTransaction에서 \\r·\\n만 글자로 바꿔 출력하면 저장값과 개행 없는 입력의 add 출력은 바이트 단위로 그대로이므로 플랜의 호환 조건과 충돌하지 않는다.","previous":1}]}

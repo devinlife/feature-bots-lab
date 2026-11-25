@@ -1,0 +1,10 @@
+단위: U06 거래 수정과 삭제
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u06
+기반: 15a853c3cbb8da07cc89f411c74f8df27a6df9b9
+검토 대상 HEAD: 242692265aeef8912128fa1e4c58abeb51e27928
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U06/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U06/plan.md
+검증: npm test 72개 통과. CLI로 사용법 오류 35개, 데이터 오류, 수정 뒤 목록과 삭제 뒤 다음 번호를 확인했습니다.
+플랜에 따라 add와 같은 포매터를 사용합니다. 메모나 분류에 개행이 들어 있으면 기존 add와 같이 확인 출력에도 개행이 들어갑니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U06/review-r1.json에 써 주세요.

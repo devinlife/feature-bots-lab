@@ -1,0 +1,22 @@
+단위: U06
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U06
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U06/request.md
+
+# 거래 수정과 삭제
+
+## 요청
+
+`gagyebu edit <id>`로 거래의 값 일부를 바꾸고, `gagyebu rm <id>`로 거래를 지운다.
+
+## 완료 조건
+
+- `edit <id> [--amount <금액>] [--type expense|income] [--category <분류>] [--date <날짜>] [--memo <글>] [--data <경로>]`: 준 값만 바꾼다. 금액·날짜는 `add`와 같은 해석(입력 편의 포함)과 검증을 쓴다. 바꿀 값이 하나도 없으면 사용법 오류.
+- 성공하면 `수정했습니다: #<id> …`(`add`의 확인 줄과 같은 꼴, 바뀐 뒤 값) 한 줄.
+- `rm <id> [--data <경로>]`: 지우고 `삭제했습니다: #<id> …` 한 줄. 지운 id는 다시 쓰지 않는다(`nextId`는 그대로).
+- id가 양의 정수가 아니면 사용법 오류(종료 2), 없는 id면 `오류: 거래 #<id>가 없습니다`(종료 1).
+- `help`에 두 명령이 보인다.
+- 테스트: 일부 값만 바뀌는지, 다른 거래가 그대로인지, 지운 뒤 `add`의 id가 이어지는지, 각 오류의 종료 코드.
+
+## 범위 밖
+
+- 여러 거래 한꺼번에 지우기, 되돌리기(뒤 단위)
