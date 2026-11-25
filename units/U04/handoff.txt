@@ -1,0 +1,6 @@
+단위: U04 거래 목록
+request: /Users/watson/dev-workspace/feature-bots-lab/units/U04/request.md
+plan: /Users/watson/dev-workspace/feature-bots-lab/units/U04/plan.md
+log: /Users/watson/dev-workspace/feature-bots-lab/units/U04/log.md
+
+plan.md의 커밋 3개를 차례로 구현하고, 점검 항목으로 스스로 점검한 뒤 Reviewer에게 넘겨 주세요.

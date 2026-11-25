@@ -1,0 +1,12 @@
+단위: U04 거래 목록
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u04
+기반: 339dfebda8a6eebafa4407bc109b794f00ac4ed1
+검토 대상 HEAD: 06dcccf3d87a8565f3d225f5bbce6af526004420
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U04/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U04/plan.md
+이전 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U04/review-r1.json
+이전 HEAD: 4ae5bf2a4e029fee0cbd2a0fdf6a74c475383db8
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U04/review-r2.json에 써 주세요.
+
+r1 지적에 따라 표는 분류와 메모를 그대로 사용하고 합계는 일반 숫자로 계산합니다. 관련 테스트 두 개를 제거했고 npm test 47개가 통과했습니다.

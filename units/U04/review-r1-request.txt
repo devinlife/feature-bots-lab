@@ -1,0 +1,11 @@
+단위: U04 거래 목록
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u04
+기반: 339dfebda8a6eebafa4407bc109b794f00ac4ed1
+검토 대상 HEAD: 4ae5bf2a4e029fee0cbd2a0fdf6a74c475383db8
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U04/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U04/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U04/review-r1.json에 써 주세요.
+
+npm test 49개 통과. 임시 파일로 add와 list를 실행해 표 정렬, 날짜 경계, 사용법 오류와 파일 보존을 점검했습니다.
+플랜 보완: 표에서는 분류·메모의 줄바꿈과 탭을 이스케이프해 한 거래를 한 줄로 표시합니다. 합계는 개별 거래가 유효한 정수여도 합산 시 정밀도를 잃을 수 있어 BigInt로 계산합니다.

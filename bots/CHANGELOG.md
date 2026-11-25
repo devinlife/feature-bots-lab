@@ -28,3 +28,9 @@ U03에서 Implementer(Codex)가 플랜에 없는 저장소 잠금·nextId 한도
 - Implementer: 플랜에 없는 방어 코드를 더하지 않는다. 필요해 보이면 result.md "제안"에 적는다.
 - Reviewer: 요청·플랜 밖 기능·방어 코드는 고치라고 하지 않고 빼라고 지적한다(major).
 - owner 개입: U03 대화에 잠금을 빼라고 알렸다.
+
+## v5 (U04 뒤)
+
+v4 뒤 새 대화로 시작한 U04에서도 Implementer가 "플랜 보완"(표의 개행 이스케이프, 합계 BigInt 정밀도)을 더했다. Reviewer가 v4 규칙대로 빼라는 major로 잡아 r2에서 통과했지만 한 회차가 더 들었다.
+
+- Implementer: 범위 규칙을 맨 끝 "Never"에서 구현 단계(3번) 본문으로 옮기고 이유(리뷰 회차 증가)를 붙였다.
