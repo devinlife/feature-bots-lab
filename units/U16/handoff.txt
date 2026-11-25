@@ -1,0 +1,6 @@
+단위: U16 (연간 보고)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U16/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U16/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U16/log.md
+
+plan.md의 커밋 2개를 순서대로 구현하고, 리뷰 전에 점검 항목으로 스스로 점검해 주세요.

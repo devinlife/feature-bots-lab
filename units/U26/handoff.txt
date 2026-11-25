@@ -1,0 +1,5 @@
+단위: U26
+request: /Users/watson/dev-workspace/feature-bots-lab/units/U26/request.md
+plan: /Users/watson/dev-workspace/feature-bots-lab/units/U26/plan.md
+log: /Users/watson/dev-workspace/feature-bots-lab/units/U26/log.md
+커밋 5개. plan.md의 점검 항목으로 리뷰 전에 스스로 점검한다.

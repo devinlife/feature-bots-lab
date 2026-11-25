@@ -1,0 +1,10 @@
+단위 U16 (연간 보고), 리뷰 1회차
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u16
+기반 4855e23b9484f48c4dd1e4ff9bcf834032188229
+검토 대상 HEAD a3005caca89e932c407efc91912bdf03b990c786
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U16/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U16/plan.md
+리뷰 결과는 /Users/watson/dev-workspace/feature-bots-lab/units/U16/review-r1.json에 써 주세요.
+첫 커밋에서 npm test 158개, 두 번째 커밋에서 165개가 통과했습니다. 플랜의 점검 항목과 완료 조건을 확인했습니다.
+임시 데이터에서 표를 확인했고, JSON의 12개월 집계를 summary와 대조했습니다. 사용법 오류 및 빠진 값은 종료 2, 데이터 오류는 종료 1, 도움말은 종료 0으로 확인했습니다.
+0096 같은 연도는 JSON의 year를 숫자로 유지하고 월 식별자와 표 제목에는 연도 네 자리를 유지합니다.

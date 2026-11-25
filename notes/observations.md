@@ -57,3 +57,4 @@
 - U09 예산: 6분 40초(U11과 병렬), 리뷰 1회차 0건. 100% 경계 정상.
 - U11 CSV 내보내기: 8분 30초(U09와 병렬), 리뷰 3회차. r1 major 2(EPIPE 스택, 범위 밖 검사), r3은 v6 규칙대로 src/cli.js 충돌 해결 확인. 범위 규칙이 데이터 손실 방지 검사까지 뺐다 → v8, U26에 되돌림. 병렬마다 명령 표·help 테스트 충돌 → U25에 자동 등록을 더함.
 - U25 공용 로직 정리: 16분 30초(구현 8분), 리뷰 2회차. r1 major 2: rm·category에 남은 업무 로직(v7 Reviewer 복사 규칙이 잡음), 범위 밖 방어 코드. 결과: registry.js 자동 명령 표, listing/transaction/types/input 공용, 레코드 검증(스택 없음), AGENTS.md 구조 절, test/helpers.js. 테스트 132→153.
+- U16 연간 보고: 5분 10초(U26과 병렬), 리뷰 1회차. U25 뒤 첫 새 명령: src/commands/report.js와 테스트만 더하고 공용 파일(cli.js, cli.test.js)을 건드리지 않았다. summarizeMonth 재사용.
