@@ -1,0 +1,9 @@
+단위 U14 (이체와 잔액), 리뷰 r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u14
+기반: 719eed4a0f05aa844d2f8789fceafb4b430f50e1
+검토 대상 HEAD: 935d6b2bbd6859862ef19bfacd5f78d0db9a696a
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U14/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U14/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U14/review-r1.json에 써 주세요.
+검증: 커밋 4개에서 각각 npm test 통과. 최종 240개 통과. 임시 파일에서 CLI 통합 점검과 git diff --check 통과.
+플랜의 전제 보정: 옛 스키마 마이그레이션이 보내는 계좌만 등록하므로, 받는 쪽으로만 쓰이는 계좌도 등록해 잔액 합계를 보존했습니다. buildTransfer의 사용법 오류는 데이터 읽기 전에 공용 requireDistinctAccounts에서 처리하므로 buildTransfer에는 미사용 usage 인자를 두지 않았습니다.

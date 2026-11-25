@@ -1,0 +1,16 @@
+단위 U18 되돌리기, 리뷰 r1
+
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u18
+기반 (git merge-base main HEAD) dbfb3ff8e5ada44b8fd4efaa0bd7308eadb4df0e
+검토 대상 HEAD 4636acef3a35190c6757de9eea639528b6637c40
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U18/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U18/plan.md
+
+커밋 8c0cd85와 4636ace를 검토해 주세요. 리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U18/review-r1.json에 써 주세요.
+
+첫 커밋 npm test 219개, 둘째 커밋과 최종 npm test 225개 통과. 임시 데이터로 저장 경로 8곳의 스냅샷과 명령 요약, 읽기·중복/미리보기 가져오기, undo 사용법·테이블·JSON, 이력 쓰기 실패 때 데이터와 이력 보존을 직접 확인했습니다.
+
+기존 테스트 네 곳의 저장 후 파일 목록을 새 이력 파일을 포함하도록 맞췄습니다. CLI가 끝날 때 요약을 비워 같은 프로세스의 저장소 직접 호출에서도 이력이 생기지 않습니다. undo는 이미 읽은 이력 배열을 popHistory에 건넵니다.
+플랜 밖: 데이터 손실 방지 — 형식 손상과 이력 파일 읽기 실패를 구분해, 권한 등으로 읽지 못한 이력을 빈 이력으로 덮어쓰지 않습니다.
+
+작업 도중 main에 계좌 변경이 합쳐졌습니다. 이 회차는 위 기반과 HEAD를 기준으로 검토해 주세요.

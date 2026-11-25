@@ -1,0 +1,10 @@
+단위 U14 (이체와 잔액), 리뷰 r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u14
+기반: 719eed4a0f05aa844d2f8789fceafb4b430f50e1
+검토 대상 HEAD: 9e01268fea025fe1199ea9c1b1f3e89120e66117
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U14/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U14/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U14/review-r1.json
+앞 회차 HEAD: 935d6b2bbd6859862ef19bfacd5f78d0db9a696a
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U14/review-r2.json에 써 주세요.
+r1에서 지적한 applyChanges의 중복 분기를 제거했습니다. CLI의 --type transfer 거부는 기존 parseType에서 처리되며 npm test 240개를 통과했습니다. r1 minor 두 건은 결과에 기록합니다.

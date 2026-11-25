@@ -1,0 +1,4 @@
+{"findings":[
+{"severity":"minor","file":"src/account.js:63","text":"r1에서 남은 지적(이번 회차에 고치지 않음): accountBalances가 등록되지 않은 account·toAccount를 조용히 건너뜁니다. 이 변경 전에 v3로 저장된, 손으로 쓴 이체가 있는 파일에서는 오류 없이 합계가 어긋날 수 있습니다. 드문 파일에서만 생기며 고칠지는 owner 판단입니다.","previous":1},
+{"severity":"minor","file":"src/csv.js:22","text":"r1에서 남은 지적(이번 회차에 고치지 않음): export는 이체를 toAccount 없이 내고, import는 transfer 행을 거부해 그 CSV 전체를 가져오지 못합니다. 플랜 '정한 것' 7에 따라 범위 밖이며 뒤 단위 몫으로 남깁니다.","previous":2}
+]}

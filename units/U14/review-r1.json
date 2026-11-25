@@ -1,0 +1,5 @@
+{"findings":[
+{"severity":"major","file":"src/transaction.js:114","text":"applyChanges의 `if (updated.type === TRANSFER) throw ... '이체로 구분을 바꿀 수 없습니다'`는 요청·플랜에 없는 방어 코드입니다. 반대 방향(비이체 → 이체)은 parseType이 `--type transfer`를 이미 사용법 오류로 막고, 플랜 커밋 3도 '바꾸지 않음'으로 정했습니다. applyChanges를 부르는 곳은 edit뿐이라 CLI에서 닿지 않고, 이 문구를 확인하는 테스트도 없습니다. 이 if 블록(114~116행)을 빼 주세요. 뺀 뒤에도 test/edit.test.js의 `--type transfer` 사례는 그대로 통과합니다.","previous":null},
+{"severity":"minor","file":"src/account.js:63","text":"accountBalances가 등록되지 않은 account·toAccount를 조용히 건너뜁니다(`source !== undefined`, `target !== undefined`). 이 변경 전의 마이그레이션은 toAccount를 등록하지 않았으므로, 손으로 쓴 이체가 있던 옛 파일이 이미 v3로 저장됐다면 오류 없이 합계가 어긋납니다. 드문 파일에서만 생기며, 플랜의 '등록된 계좌만 보인다' 범위라 고칠지는 owner 판단입니다.","previous":null},
+{"severity":"minor","file":"src/csv.js:22","text":"이번 변경으로 이체를 만들 수 있게 되었지만 export는 toAccount 없이 내고, import는 transfer 행을 거부해 그 CSV 전체를 가져오지 못합니다. 플랜 '정한 것' 7에 따라 범위 밖이므로 이번 단위에서는 고치지 말고, 뒤 단위 몫으로 owner가 알 수 있게 남깁니다.","previous":null}
+]}

@@ -1,0 +1,15 @@
+단위 U18 되돌리기, 리뷰 r2
+
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u18
+기반 (git merge-base main HEAD) dbfb3ff8e5ada44b8fd4efaa0bd7308eadb4df0e
+검토 대상 HEAD 15ddb36b1b92ac01a496fce7f21adf50fdc25e43
+앞 회차 HEAD 4636acef3a35190c6757de9eea639528b6637c40
+앞 회차 리뷰 /Users/watson/dev-workspace/feature-bots-lab/units/U18/review-r1.json
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U18/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U18/plan.md
+
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U18/review-r2.json에 써 주세요.
+
+r1의 critical, major 및 minor 두 건을 반영했습니다. 공용 데이터 검증을 복원 직전에 실행하고, 잘못된 스냅샷으로 undo 시 종료 1과 두 파일 보존을 확인했습니다. 데이터 쓰기만 실패시켜 직전 상태가 이미 이력에 남았는지도 검증합니다. 이력 읽기 오류 문구를 공용화했고 이력 경로가 폴더일 때 원본을 보존하는 테스트를 더했습니다.
+
+npm test 228개 통과. 별도 임시 복제본에서 복원 검증을 빼거나 데이터 쓰기를 앞당기면 각 회귀 테스트가 실패하는 것도 확인했습니다.
