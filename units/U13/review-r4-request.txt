@@ -1,0 +1,13 @@
+단위: U13 (계좌)
+회차: r4 (로컬 JSON API 변경과의 충돌 해결 뒤 첫 리뷰)
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u13
+기반: dbfb3ff8e5ada44b8fd4efaa0bd7308eadb4df0e
+검토 대상 HEAD: 719eed4a0f05aa844d2f8789fceafb4b430f50e1
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U13/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U13/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U13/review-r3.json
+앞 회차 HEAD: 750849b3bb08af924055524223f355a8b87530d8
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U13/review-r4.json에 써 주세요.
+r3 지적 0건. 이후 main에 먼저 합쳐진 로컬 JSON API 변경을 리베이스하면서 src/commands/list.js, src/commands/search.js, src/commands/budget.js, src/input.js, src/listing.js, test/input.test.js, test/list.test.js, test/search.test.js의 충돌을 풀었습니다.
+API와 CLI가 공유하는 parseListingFilters, parseNonemptyOption과 API 쪽 currentMonth를 유지하고, U13의 목록 계좌 칸·사용법·예산 하위 명령 공용화를 적용했습니다. API 테스트 픽스처에 현재 스키마 계좌를 추가했습니다. CSV 가져오기 수정은 그대로입니다.
+검증: 리베이스 뒤 커밋 6개 모두 npm test 통과, 최종 229개 통과. 두 기능이 만나는 부분과 완료 조건을 검토해 주세요.

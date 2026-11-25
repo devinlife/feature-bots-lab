@@ -1,0 +1,6 @@
+단위: U18 되돌리기
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U18/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U18/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U18/log.md
+
+플랜의 커밋 2개를 구현하고 점검 항목으로 스스로 점검한 뒤 Reviewer에게 넘겨 주세요.
