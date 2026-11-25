@@ -1,0 +1,7 @@
+단위: U25 (공용 로직 정리)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U25/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U25/plan.md
+기록: /Users/watson/dev-workspace/feature-bots-lab/units/U25/log.md
+감사 근거: /Users/watson/dev-workspace/feature-bots-lab/units/U25/audit-1.md
+
+커밋 5개. 리뷰 전에 plan.md의 "점검 항목"으로 스스로 점검한다. "정한 것" 2~5는 사용자에게 보이는 작은 변화이니 그대로 따른다.

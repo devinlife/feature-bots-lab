@@ -1,0 +1,3 @@
+{"findings":[
+{"severity":"minor","file":"src/report.js:53","text":"예산 설정·삭제(setBudget, removeBudget)는 데이터를 바꾸는 규칙인데 집계 모듈 report.js에 있고, AGENTS.md 구조 절의 report.js 설명(월 집계와 예산 사용 계산)에도 없습니다. 뒤 단위가 찾기 어렵습니다. AGENTS.md 그 줄에 예산 설정·삭제를 더하거나 두 함수를 src/budget.js로 옮기세요.","previous":null}
+]}

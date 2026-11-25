@@ -1,0 +1,11 @@
+U25 공용 로직 정리의 1회차 리뷰를 요청합니다.
+
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u25
+기반: 4474504ce18b39491c46749737b374b436e44321
+검토 대상 HEAD: 78b81da7123877974edec8b91754699be13bb263
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U25/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U25/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U25/review-r1.json에 써 주세요.
+
+다섯 커밋에서 npm test가 각각 132, 138, 140, 147, 148개 통과했습니다. 기존 버전과 인자 오류 81개, 정상 출력 15개, 빈 --data 호출 13개의 종료 코드와 출력을 대조했습니다. 임시 명령 파일만 추가해 help와 테스트에서 자동 등록을 확인한 뒤 지웠습니다.
+검토 참고: Node가 test/helpers.js를 테스트로 세므로 npm test의 파일 범위를 AGENTS.md 기준인 test/*.test.js로 지정했습니다. 빈 --data가 다른 사용법 오류보다 앞서는 명령은 loadData 전에 같은 공용 검사를 호출해 우선순위를 보존했습니다.
