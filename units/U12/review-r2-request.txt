@@ -1,0 +1,13 @@
+단위: U12 (CSV 가져오기)
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u12
+기반: 2f8f2f137176b48daeb0afc693ecd0108ad1684f
+검토 대상 HEAD: 56c118b5ac8e7bfd9ae09dfbc61ada295ed5e490
+이전 HEAD: be1e7e9e961b8736f94bb82fc91c1ed9f93d59d4
+이전 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U12/review-r1.json
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U12/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U12/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U12/review-r2.json에 써 주세요.
+
+r1 주요 지적을 반영했습니다. 잘못된 UTF-8은 치환 문자로 저장되기 전에 거절합니다. CP949 메모 파일에서 종료 1과 기존 파일 보존을 검증합니다. 중복 비교 다섯 필드 각각에 대해 한 필드만 다른 행을 검증합니다.
+minor 두 건을 반영했습니다. 기본 분류 상수를 공용으로 사용하고 CSV 구분 파서를 src/input.js로 옮겼습니다. npm test 189개 통과.

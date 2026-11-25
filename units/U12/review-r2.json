@@ -1,0 +1,5 @@
+{"findings":[
+{"severity":"minor","file":"src/transaction.js:55","text":"r1 지적이 그대로 남았습니다. 행 단위 catch가 DataError를 모두 행 오류로 바꿔, 데이터 파일의 nextId가 잘못되면 `<줄>행: 데이터 파일을 읽을 수 없습니다: …`가 행마다 반복되고, 상대 날짜의 GAGYEBU_TODAY 오류도 행 오류가 됩니다. 데이터·환경 오류는 그대로 던지고 행 값의 오류만 모으세요.","previous":2},
+{"severity":"minor","file":"src/csv.js:122","text":"r1 지적이 그대로 남았습니다. 태그에 `;`가 있거나 저장된 태그가 `#`으로 시작하면 내보내기 → 가져오기 왕복에서 태그가 달라집니다. U11 형식에서 온 제약이며 형식을 바꿀지는 owner 판단입니다.","previous":5},
+{"severity":"minor","file":"src/csv.js:88","text":"r1 지적이 그대로 남았습니다. 따옴표 없는 칸의 `\"`나 홀로 있는 `\\r`을 거절하는 분기는 플랜의 CSV 형식 오류 목록에 없어, 손본 파일의 글자 하나로 파일 전체가 거절됩니다. RFC 4180에는 맞으므로 남길지는 owner 판단입니다.","previous":6}
+]}
