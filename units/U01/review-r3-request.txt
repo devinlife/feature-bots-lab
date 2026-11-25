@@ -1,0 +1,11 @@
+단위: U01
+회차: 3 (이번 단위에 한해 owner 허가)
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u01
+기반: 433123aafee35d68a197da7998defd71b47f8ef7
+검토 대상 HEAD: 2d55e5bb6538fa8b6430a182cb002cee7be31146
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U01/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U01/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U01/review-r2.json
+앞 회차 HEAD: e4c6ee5330446af2fc2b4b653ed27892f8b4925c
+r2의 major와 minor를 함께 수정했습니다. 인자 없음, help, --help, --version, 알 수 없는 명령을 포함한 직접 실행 16건에서 출력과 종료 코드를 대조했습니다. npm test 12개가 통과했습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U01/review-r3.json에 써 주세요.

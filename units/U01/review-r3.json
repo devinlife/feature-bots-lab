@@ -1,0 +1,1 @@
+{"findings":[{"severity":"minor","file":"src/options.js:29","text":"깃발에 값을 준 오류 문구가 조사 `은`으로 고정돼 `gagyebu help --help=nope`가 `--help은 값을 받지 않는다`를 출력한다(`help`는 `는`이 맞다). `--${name} 깃발은 값을 받지 않는다`처럼 이름에 조사가 붙지 않게 고치고, 이 문구를 확인하는 test/cli.test.js:49와 test/options.test.js:43도 함께 맞춘다.","previous":null}]}

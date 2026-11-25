@@ -11,3 +11,8 @@
 2026-11-25T23:36:38+09:00 reviewer r2 끝 critical 0 major 1 minor 1
 2026-11-25T23:36:51+09:00 implementer 멈춤
 2026-11-25T23:37:47+09:00 owner 재개(r3 허락)
+2026-11-25T23:37:57+09:00 implementer 시작 (r3 재개)
+2026-11-25T23:38:58+09:00 implementer 리뷰 r3 요청
+2026-11-25T23:39:02+09:00 reviewer r3 시작
+2026-11-25T23:39:21+09:00 reviewer r3 끝 critical 0 major 0 minor 1
+2026-11-25T23:39:53+09:00 implementer 완료
