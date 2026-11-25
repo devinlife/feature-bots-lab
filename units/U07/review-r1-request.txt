@@ -1,0 +1,9 @@
+단위: U07
+회차: 1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u07
+기반: 01d619422590c6a4a885d6aeeb8eb27c1de191d4
+검토 대상 HEAD: e74954951e92c5c386c06edc0c836448cc8ee30f
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U07/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U07/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U07/review-r1.json에 기록하고 이 대화에 회신해 주세요.
+세 커밋 각각과 최종 HEAD에서 npm test가 통과했고, 최종 87개 테스트와 임시 데이터 CLI 점검을 통과했습니다.

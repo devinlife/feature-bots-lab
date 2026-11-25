@@ -1,0 +1,23 @@
+단위: U07
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U07
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U07/request.md
+
+# 분류 관리
+
+## 요청
+
+분류를 데이터 파일에 목록으로 두고 `gagyebu category`로 관리한다. 거래는 등록된 분류만 쓸 수 있다.
+
+## 완료 조건
+
+- 데이터에 `categories`(구분별 이름 목록: `{ "expense": [...], "income": [...] }`)를 둔다. 기본값 지출 `식비, 교통, 주거, 통신, 생활, 의료, 문화, 기타`, 수입 `급여, 용돈, 기타`.
+- 스키마 버전을 2로 올린다. 버전 1 파일을 읽으면 기본 분류에 그 파일의 거래가 쓰는 분류를 구분별로 더해 버전 2로 올린다(다음 쓰기 때 저장). 거래 데이터는 바뀌지 않는다.
+- `category list [--type expense|income] [--json]`: 구분별 목록과 분류마다 거래 수.
+- `category add <이름> [--type expense|income]`(기본 expense): 이미 있으면 `오류: 이미 있는 분류입니다: <이름>`(종료 1). 이름은 앞뒤 공백을 빼고 1~20자, 비면 사용법 오류.
+- `category rm <이름> [--type …]`: 그 분류를 쓰는 거래가 있으면 `오류: <N>건의 거래가 쓰는 분류입니다: <이름>`(종료 1)으로 거부. 없는 분류는 종료 1.
+- `add`·`edit`: 거래 구분에 등록되지 않은 분류면 `오류: 없는 분류입니다: <이름> (gagyebu category add로 더하세요)`(종료 1). `--category` 없이 추가하면 `기타`.
+- 테스트: 버전 1 파일 올리기, 각 하위 명령, 거래 명령의 분류 검사, 오류 종료 코드.
+
+## 범위 밖
+
+- 분류 이름 바꾸기, 하위 분류
