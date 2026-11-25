@@ -1,0 +1,7 @@
+단위: U28 참조 무결성
+request: /Users/watson/dev-workspace/feature-bots-lab/units/U28/request.md
+plan: /Users/watson/dev-workspace/feature-bots-lab/units/U28/plan.md
+log: /Users/watson/dev-workspace/feature-bots-lab/units/U28/log.md
+audit: /Users/watson/dev-workspace/feature-bots-lab/units/U28/audit-2.md
+
+plan.md의 커밋 3개를 순서대로 구현하고, 리뷰 전에 점검 항목으로 스스로 점검한다.

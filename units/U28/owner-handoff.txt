@@ -1,0 +1,19 @@
+단위: U28
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U28
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U28/request.md
+
+# 참조 무결성
+
+## 요청
+
+외부 감사 2(`units/U28/audit-2.md`)가 찾은 단위 사이의 참조 결함을 고친다. 계좌·분류를 지울 때 반복 규칙을 세지 않고, 거래 id가 겹칠 수 있다.
+
+## 완료 조건
+
+- `account rm`과 `category rm`이 반복 규칙(`recurring`)이 쓰는 계좌·분류도 거부한다: `오류: <N>개 반복 규칙이 쓰는 계좌입니다: <이름>`, `오류: <N>개 반복 규칙이 쓰는 분류입니다: <이름>`(종료 1). 거래·예산·반복 규칙 사용 수를 세는 일은 한 함수가 한다(지금 계좌와 분류가 따로 센다).
+- `readData`가 거래 id 중복과 `nextId`가 최대 거래 id 이하인 것을 반복 규칙(`nextRecurringId`)과 같은 방식으로 데이터 읽기 오류(종료 1)로 거부한다. 문구는 `거래 #<id>가 두 번 있습니다`, `nextId(<값>)가 가장 큰 거래 번호(<값>)보다 커야 합니다`.
+- 테스트: 반복 규칙이 쓰는 계좌·분류 삭제 거부, id 중복과 nextId 읽기 오류. 지금 `recurring.test.js`의 "규칙의 분류·계좌가 없어지면 적용이 실패한다"는 파일을 직접 써서 만드는 상태이므로 그대로 둔다.
+
+## 범위 밖
+
+- 이름 바꾸기, 연쇄 삭제

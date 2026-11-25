@@ -1,0 +1,10 @@
+단위: U29
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u29
+기반 (git merge-base main HEAD): cc53ee498e733500c6e122f6bbaff83a9a114170
+검토 대상 HEAD: 70b93234a3ba3ab684734dfec2a5cbb34cef6d21
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U29/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U29/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U29/review-r1.json 에 써 주세요.
+검증: 세 커밋의 npm test 각각 320·327·328개 통과, 최종 HEAD에서도 328개 통과. CLI에서 손상 종류 세 가지, 동일 초 원본 보존, 미확인 복원, 잘못된 백업 우선 거부, 정상/없는 데이터 복원과 이력, 이체만 있는 달 및 빈 달, 잘못된 인자 종료 2를 확인했습니다.
+플랜 밖: 데이터 손실 방지 — --data가 실제 디렉터리이면 복원 중 그 폴더를 통째로 옮기지 않도록 차단하고 회귀 테스트를 추가했습니다.

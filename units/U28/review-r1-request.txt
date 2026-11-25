@@ -1,0 +1,10 @@
+단위: U28 참조 무결성
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u28
+기반: cc53ee498e733500c6e122f6bbaff83a9a114170
+검토 대상 HEAD: 6579883dc7f5197fbc35cacfc0b5f1b2421908d2
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U28/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U28/plan.md
+검증: 각 커밋의 npm test 통과(320, 322, 325개). 최종 325개 통과. 백업·되돌리기의 중복 번호 거부와 파일 보존, 관련 명령의 사용법 오류 24건을 별도 실행으로 확인했습니다.
+후속 제안: 번호가 안전한 정수의 상한에 가까운 파일에서 새 번호를 배정할 수 있는지 저장 전에 검사하는 방안. 플랜 범위에 맞춰 이번에 한도 검사는 추가하지 않았습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U28/review-r1.json에 작성해 주세요.

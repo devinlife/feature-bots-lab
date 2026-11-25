@@ -1,0 +1,7 @@
+단위: U29
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U29
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U29/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U29/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U29/log.md
+
+plan.md의 커밋 3개를 순서대로 구현하고, 리뷰 전에 점검 항목으로 스스로 점검한다.
