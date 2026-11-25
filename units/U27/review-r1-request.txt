@@ -1,0 +1,11 @@
+단위 U27 (CSV 왕복의 이체), 리뷰 r1
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u27
+기반 bcbb28d4b43de5129ba12912a8635240b191ce88
+검토 대상 HEAD a61177bb27dd7c1bbdcbe191a33a71d2bd15cc20
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U27/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U27/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U27/review-r1.json 에 써 주세요.
+
+플랜의 네 커밋을 순서대로 구현했습니다. 마지막 npm test 319건이 통과했습니다.
+임시 가계부에서 이체 CSV 왕복, 받는 계좌의 수식 보호와 따옴표 복원, 오류 행과 데이터 보존, 옛 CSV 호환, 명령별 사용법 오류를 직접 확인했습니다.
+기존 CSV 태그 규칙에서 태그 이름의 선행 #과 내부 세미콜론은 왕복 시 달라질 수 있어, 공유 태그 형식 보완은 별도 제안으로 기록할 예정입니다.

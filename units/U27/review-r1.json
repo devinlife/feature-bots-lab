@@ -1,0 +1,1 @@
+{"findings":[{"severity":"minor","file":"src/transaction.js:87","text":"가져오기에서 account와 to_account가 둘 다 빈 이체 행은 requireDistinctAccounts가 먼저 걸려 '보내는 계좌와 받는 계좌는 달라야 합니다'가 됩니다. 플랜의 '정한 것'(빈 계좌는 '없는 계좌입니다: ')과 어긋나고 원인(계좌가 비었음)을 알리지 않습니다. 행은 정상적으로 거부되고 데이터는 안전합니다. 고친다면 가져오기 전용 검사를 두지 말고 buildTransfer 안에서 처리하되 transfer의 같은 계좌 사용법 오류(종료 2)는 유지해야 합니다. 그대로 두어도 됩니다.","previous":null}]}
