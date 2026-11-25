@@ -1,0 +1,10 @@
+단위: U02 (데이터 저장소)
+회차: 1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u02
+기반: 2d55e5bb6538fa8b6430a182cb002cee7be31146
+검토 대상 HEAD: 5f43a1496ad1a9477afbea7ec0b0051ccff077d8
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U02/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U02/plan.md
+검토 결과: /Users/watson/dev-workspace/feature-bots-lab/units/U02/review-r1.json에 작성해 주세요.
+검증: npm test 24개 통과. 기존 CLI 오류 출력과 종료 코드, 동시에 실행한 쓰기 8건의 정상 JSON 및 임시 파일 정리를 확인했습니다.
+플랜과 다른 구현: 임시 파일에는 UUID 이름과 배타적 생성을 사용하고, CLI 오류 메시지 안의 개행은 이스케이프합니다.

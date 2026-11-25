@@ -21,7 +21,7 @@
    `orca orchestration send --to bot:reviewer --chat new --type question --subject "[<단위>] 리뷰 r<N>" --body-file <단위 폴더>/review-r<N>-request.txt`
    본문: 단위, 회차, 작업 공간 경로, 기반(`git merge-base main HEAD`), 검토 대상 HEAD, `request.md`·`plan.md` 경로, 2회차부터는 앞 회차 리뷰 파일과 앞 회차 HEAD, 결과를 `<단위 폴더>/review-r<N>.json`에 쓰라는 것.
    보낸 뒤 턴을 끝낸다. 답은 메일로 이 대화에 온다.
-7. 리뷰 답이 오면 `review-r<N>.json`을 읽는다. critical·major가 있으면 고친다. 지적마다 같은 종류의 문제가 다른 자리에도 있는지 찾아(`grep` 등) 함께 고친다. 새 커밋을 더하고 `npm test` 뒤 다음 회차 리뷰를 요청한다. 리뷰는 최대 2회차다. 2회차에도 critical·major가 남으면 멈춘다. minor는 고칠지 내가 정한다.
+7. 리뷰 답이 오면 `review-r<N>.json`을 읽는다. critical·major가 있으면 고친다. 지적마다 같은 종류의 문제가 다른 자리에도 있는지 찾아(`grep` 등) 함께 고친다. 새 커밋을 더하고 `npm test` 뒤 다음 회차 리뷰를 요청한다. 리뷰는 최대 2회차다. 2회차에도 critical·major가 남으면 멈춘다. minor는 고칠지 내가 정하고, minor만 고쳤으면 다시 리뷰를 요청하지 않고 `npm test` 뒤 합친다.
 8. 합친다. main이 기반보다 앞서 있으면 작업 공간에서 `git rebase main` 뒤 `npm test`. 그다음 `git -C $PRIMARY merge --ff-only unit/<단위>`. PRIMARY가 main이 아니거나 커밋하지 않은 변경이 있으면 멈춘다.
 9. 작업 공간을 지운다: `orca worktree rm --worktree path:<작업 공간> --delete-branch`.
 10. `result.md`를 쓰고 `log.md`에 `완료`를 남긴다. `result.md`의 첫 줄은 `상태: 완료`이고, 이어서 커밋 목록(sha와 제목), `npm test` 결과(통과 수), 리뷰 회차와 남긴 minor 지적, 플랜과 달라진 점을 적는다.

@@ -1,0 +1,13 @@
+단위: U02 (데이터 저장소)
+회차: 2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u02
+기반: 2d55e5bb6538fa8b6430a182cb002cee7be31146
+검토 대상 HEAD: 9b0284b49e5ba188e521dd5ca4dc64f65cebe3f4
+앞 회차 HEAD: 5f43a1496ad1a9477afbea7ec0b0051ccff077d8
+앞 회차 검토 결과: /Users/watson/dev-workspace/feature-bots-lab/units/U02/review-r1.json
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U02/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U02/plan.md
+검토 결과: /Users/watson/dev-workspace/feature-bots-lab/units/U02/review-r2.json에 작성해 주세요.
+반영: 새 데이터 파일의 접근을 소유자로 제한하고 기존 일반 파일을 덮어쓸 때 권한을 보존합니다. 예상 밖의 JSON 직렬화 오류는 원래 오류로 전파합니다.
+남긴 지적: 심볼릭 링크 대상 추적은 별도 경로 정책 결정이 필요합니다. 비동기 명령의 처리 오류를 실제 CLI에서 확인하는 테스트는 해당 명령이 생기는 단위에서 다룰 수 있습니다.
+검증: npm test 26개 통과.

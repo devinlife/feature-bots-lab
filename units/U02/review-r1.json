@@ -1,0 +1,6 @@
+{"findings":[
+{"severity":"minor","file":"src/store.js:65","text":"임시 파일을 기본 모드(0666 & umask)로 새로 만들어 rename하므로, 사용자가 chmod 600 해 둔 데이터 파일이 다음 쓰기에서 보통 0644로 바뀐다. 대상 파일이 있으면 그 mode를 임시 파일에 적용(statSync 후 fchmodSync)하고 테스트를 더한다.","previous":null},
+{"severity":"minor","file":"src/store.js:72","text":"데이터 경로가 심볼릭 링크(동기화 폴더·dotfiles)면 rename이 링크를 일반 파일로 바꾸고 원래 대상은 옛 내용으로 남는다. 쓰기 전에 링크의 실제 경로를 풀어 그 폴더에 임시 파일을 만들고 rename한다(끊어진 링크도 고려).","previous":null},
+{"severity":"minor","file":"src/store.js:73","text":"try가 전체를 감싸 파일 시스템 오류가 아닌 프로그램 오류(BigInt·순환 참조의 TypeError 등, 83행)도 DataError가 되어 '예상 못 한 오류는 스택과 함께 종료 1' 경로를 타지 못한다. JSON.stringify(57-60행)를 try 밖에 두거나 error.code가 없는 오류는 그대로 다시 던진다.","previous":null},
+{"severity":"minor","file":"src/cli.js:45","text":"run이 비동기 명령의 거부를 reportError로 보내는 동작(return await)과 DataError가 run을 거쳐 종료 1이 되는 경로를 확인하는 테스트가 없다(help의 동기 UsageError만 덮인다). await를 지워도 테스트가 통과하므로, 비동기 명령이 생기는 단위에서 CLI 테스트를 더한다.","previous":null}
+]}
