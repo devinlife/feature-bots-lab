@@ -1,0 +1,10 @@
+단위 U11 CSV 내보내기
+회차 r1
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u11
+기반 c097a30ec6cb9f6703b6509d12edd334064329d6
+검토 대상 HEAD a9f37b71d57d47ca1e919a4a8f965f312f12cecd
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U11/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U11/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U11/review-r1.json에 쓰고 이 대화로 알려 주세요.
+npm test 122개 통과. 임시 데이터로 stdout과 BOM 파일의 바이트를 대조했고 list/search 기존 명령 30건의 출력 및 종료 코드가 기반과 일치했습니다.
+자체 점검에서 --out --force가 원본 데이터를 덮을 수 있음을 확인했습니다. 플랜의 원본 보존 조건을 충족하도록 동일 파일을 가리키는 출력 경로를 거부하는 처리와 회귀 테스트를 둘째 커밋에 넣었습니다.

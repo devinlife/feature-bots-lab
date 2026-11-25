@@ -1,0 +1,9 @@
+단위 U09 (예산), 리뷰 r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u09
+기반 (git merge-base main HEAD): c097a30ec6cb9f6703b6509d12edd334064329d6
+검토 대상 HEAD: 3e90a3b60b8a5c61c40e1c6850790fa6cc33244a
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U09/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U09/plan.md
+세 커밋에서 각각 npm test를 통과했고, 최종 119개 및 플랜의 CLI 점검을 통과했습니다.
+데이터 기본값 변경으로 저장 JSON을 비교하는 기존 테스트의 기대값을 갱신했고, 공용 서식 함수에서 예산 목록과 요약의 퍼센트 표기를 공유합니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U09/review-r1.json에 써 주세요.
