@@ -1,0 +1,10 @@
+단위: U13 (계좌)
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u13
+기반: dd4b03a64d9dc7e32c0cc75ca85552786639f5b4
+검토 대상 HEAD: 67dfb89183d29a5f896cc8e0ce2ccd8ba62fca75
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U13/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U13/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U13/review-r1.json에 써 주세요.
+검증: 각 커밋에서 npm test 통과, 최종 201개 통과. 변경한 명령 7개의 모르는 옵션·남는 인자·빠진 값과 버전 1·2 원본 보존을 CLI에서 직접 확인했습니다.
+이전 거래의 빈 account 문자열은 계좌 목록 생성에서 건너뛰고, 이전 스키마가 읽을 수 있었던 거래는 그대로 읽습니다. 문자열이 아닌 account는 기존 거래 검증에서 거부합니다.

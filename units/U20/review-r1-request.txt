@@ -1,0 +1,9 @@
+단위: U20 (웹 서버와 JSON API)
+회차: 1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u20
+기반: 1635568f3ae8c1e7c67082a064e3ddd5e6a98131
+검토 대상 HEAD: 50f9408b3bd4bf0489095d91bd5a1b9ed371ccbd
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U20/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U20/plan.md
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U20/review-r1.json에 써 주세요.
+검증: 각 커밋 및 최종 npm test 통과(최종 214개). curl로 거래·요약·보고와 405를 확인했습니다. 기본 포트 4780에서 IPv4 루프백 바인딩과 Ctrl+C 종료 코드 0도 확인했습니다. 예상하지 못한 URL 오류는 JSON 500 및 stderr 로그를 남겼고, 다음 정상 요청을 처리했습니다.
