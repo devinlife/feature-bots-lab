@@ -1,0 +1,11 @@
+단위 U14 (이체와 잔액), 리뷰 r3 (rebase 뒤 소스 통합 충돌 재검토)
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u14
+기반: 1bc362cc77bc06f2c99de6b3fb34aefadcc4aa3e
+검토 대상 HEAD: 40dfe46adfc67a9893ac070e143a92f783bef9fc
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U14/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U14/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U14/review-r2.json
+앞 회차 HEAD: 9e01268fea025fe1199ea9c1b1f3e89120e66117
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U14/review-r3.json에 써 주세요.
+rebase는 텍스트 충돌 없이 끝났으나 main의 undo가 validateTransaction의 오류 생성 인자를 filePath에서 invalid로 바꿔 저장소 테스트가 실패했습니다. 40dfe46에서 받는 계좌 검사를 공용 invalid 콜백으로 연결해 일반 읽기와 이력 복원의 오류 문구를 보존했습니다.
+npm test 254개 통과. 실제 CLI에서 이체 이력 복원 및 받는 계좌를 뺀 이력 거부와 파일 보존을 확인했습니다.
