@@ -1,0 +1,12 @@
+단위 U11 CSV 내보내기
+회차 r2
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u11
+기반 c097a30ec6cb9f6703b6509d12edd334064329d6
+검토 대상 HEAD 0b8bbf377ed68a81cfbd4f4b58736d110448849f
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U11/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U11/plan.md
+앞 회차 리뷰 /Users/watson/dev-workspace/feature-bots-lab/units/U11/review-r1.json
+앞 회차 HEAD a9f37b71d57d47ca1e919a4a8f965f312f12cecd
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U11/review-r2.json에 쓰고 이 대화로 알려 주세요.
+r1 지적에 따라 stdout 출력을 기존 CLI처럼 console.log로 바꿨습니다. 끝 LF는 console.log가 붙이며 CSV의 CRLF 바이트는 유지됩니다. 5,000건과 닫힌 파이프로 회귀 테스트를 추가했습니다. 원본 경로 보호 코드와 그 테스트는 제거했습니다.
+npm test 121개 통과. 거래 5,000건으로 export | head -1을 직접 실행해 pipefail에서도 종료 0, stderr 없음, 머리 줄 일치를 확인했습니다.

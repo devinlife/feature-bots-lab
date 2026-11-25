@@ -1,0 +1,11 @@
+단위 U11 CSV 내보내기
+회차 r3 (main 재배치 중 소스 충돌 해결 확인)
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u11
+기반 3e90a3b60b8a5c61c40e1c6850790fa6cc33244a
+검토 대상 HEAD 4474504ce18b39491c46749737b374b436e44321
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U11/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U11/plan.md
+앞 회차 리뷰 /Users/watson/dev-workspace/feature-bots-lab/units/U11/review-r2.json
+앞 회차 HEAD 0b8bbf377ed68a81cfbd4f4b58736d110448849f
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U11/review-r3.json에 쓰고 이 대화로 알려 주세요.
+main에 예산 기능이 들어가 src/cli.js와 test/cli.test.js가 충돌했습니다. 양쪽 명령과 도움말을 보존하고 summary, export, budget 순서로 뒀습니다. range-diff로 두 충돌 파일 외에 U11 패치의 변경이 없음을 확인했습니다. npm test 132개 통과했고 도움말에서 두 명령을 확인했습니다. r2의 원본 덮어쓰기 보호 minor는 소유자 결정 사항으로 남겼습니다.
