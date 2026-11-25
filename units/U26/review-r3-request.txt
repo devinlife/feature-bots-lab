@@ -1,0 +1,14 @@
+단위: U26
+회차: r3
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u26
+기반: f7d4b8254c3890ecde8cdd7b97f05eeec587e457
+검토 대상 HEAD: 2f8f2f137176b48daeb0afc693ecd0108ad1684f
+앞 회차 HEAD: 004bc8a6571539af25eea11503f2996e12923287
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U26/review-r2.json
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U26/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U26/plan.md
+결과 파일: /Users/watson/dev-workspace/feature-bots-lab/units/U26/review-r3.json
+r2의 영문 m 사례를 추가했습니다. 나머지 minor 2건은 보류합니다.
+main에 연간 보고와 차트가 먼저 합쳐져 리베이스했습니다. src/format.js의 막대 그리기와 조사 함수, src/commands/summary.js 및 src/commands/report.js의 차트·달 표시와 공용 인자 오류 처리를 함께 살렸습니다. 테스트 충돌은 test/format.test.js와 test/input.test.js의 import에서 두 쪽을 보존했습니다.
+새 연간 report 명령에도 공용 unexpectedArgument를 쓰고, 기존 report 사용법 테스트를 새 문구와 공용 단언으로 맞췄습니다. 리베이스한 7개 커밋 각각 npm test 통과, 최종 173개 통과입니다.
+소스 충돌 해결과 새 report 명령의 오류 문구를 확인해 위 JSON 파일에 결과를 써 주세요.

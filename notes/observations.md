@@ -59,3 +59,4 @@
 - U25 공용 로직 정리: 16분 30초(구현 8분), 리뷰 2회차. r1 major 2: rm·category에 남은 업무 로직(v7 Reviewer 복사 규칙이 잡음), 범위 밖 방어 코드. 결과: registry.js 자동 명령 표, listing/transaction/types/input 공용, 레코드 검증(스택 없음), AGENTS.md 구조 절, test/helpers.js. 테스트 132→153.
 - U16 연간 보고: 5분 10초(U26과 병렬), 리뷰 1회차. U25 뒤 첫 새 명령: src/commands/report.js와 테스트만 더하고 공용 파일(cli.js, cli.test.js)을 건드리지 않았다. summarizeMonth 재사용.
 - U17 막대 차트: 4분 50초, 리뷰 1회차 0건.
+- U26 문구 정리: 13분 20초(U16·U17과 병렬), 리뷰 3회차(r3은 src 충돌 5개 해결 확인). 조사 함수 테스트가 틀린 구현을 통과시킨다는 major를 Reviewer가 변이로 찾았다. 데이터 파일 덮어쓰기 방지(링크 포함) 확인.

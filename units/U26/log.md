@@ -9,3 +9,7 @@
 2026-11-26T01:09:04+09:00 implementer 리뷰 r2 요청
 2026-11-26T01:09:08+09:00 reviewer r2 시작
 2026-11-26T01:09:25+09:00 reviewer r2 끝 critical 0 major 0 minor 3
+2026-11-26T01:12:00+09:00 implementer 리뷰 r3 요청
+2026-11-26T01:12:03+09:00 reviewer r3 시작
+2026-11-26T01:12:21+09:00 reviewer r3 끝 critical 0 major 0 minor 2
+2026-11-26T01:13:03+09:00 implementer 완료
