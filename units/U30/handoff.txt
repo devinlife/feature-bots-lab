@@ -1,0 +1,6 @@
+단위: U30
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U30/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U30/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U30/log.md
+
+plan.md의 커밋 5개를 순서대로 구현하고, 리뷰 전에 점검 항목으로 스스로 점검한 뒤 result.md를 단위 폴더에 써 주세요.

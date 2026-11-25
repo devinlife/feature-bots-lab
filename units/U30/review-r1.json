@@ -1,0 +1,4 @@
+{"findings":[
+{"severity":"minor","file":"test/list.test.js:45","text":"output·assertError와 같은 본문이 다른 이름으로 남아 있습니다. test/list.test.js:45 assertOutput과 test/category.test.js:35 assertOutput(두 벌이 서로 같고 앞부분이 output), test/list.test.js:51 readJson과 test/server.test.js:69 cliJson(JSON.parse(output(결과))와 같음, list의 readJson은 helpers의 readJson과 이름도 겹침), test/recurring.test.js:34 assertDataError(assertError(result, 1, `오류: ${message}\\n`)와 같음). assertOutput은 helpers.js에 한 벌 두거나 assert.equal(output(result), expected)로 바꾸고, 나머지는 output·assertError를 부르게 고치세요. 요청이 이름 댄 함수의 로컬 정의는 모두 없어졌고 플랜은 assertOutput·assertDataError를 남기기로 했습니다.","previous":null},
+{"severity":"minor","file":"src/store.js:130","text":"`거래 #${id}가 두 번 있습니다`에 조사가 직접 적혀 있어 '#1가'처럼 틀린 문구가 나옵니다. 완료 조건(조사를 withParticle로)과 '동작 변화 없음'이 부딪혀 플랜과 result.md가 남기기로 한 자리입니다. 코드는 지금대로 두고 owner가 문구 수정(src/transaction.js의 `거래 #${withParticle(String(id), '이/가')}` 방식)을 따로 할지 확인하세요.","previous":null}
+]}
