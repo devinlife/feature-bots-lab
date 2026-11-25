@@ -1,0 +1,1 @@
+{"findings":[{"severity":"minor","file":"src/commands/search.js:17","text":"검색 글의 앞뒤 공백을 빼고 비교한다. 요청은 글의 부분 일치이고 플랜은 앞뒤 공백 제거를 빈 글 판정에만 적었다. 따옴표로 준 ' 2인' 같은 글이 공백 없는 '점심2인'에도 맞는다. trim은 빈 글 검사에만 쓰고 비교는 args[0].toLowerCase()로 하며, test/search.test.js의 '  COUPON  ' 기대를 그에 맞춘다. 공백 제거가 의도라면 플랜의 '정한 것'에 적는다.","previous":null}]}
