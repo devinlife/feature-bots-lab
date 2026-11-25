@@ -1,0 +1,5 @@
+단위: U10 (검색과 태그)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U10/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U10/plan.md
+기록: /Users/watson/dev-workspace/feature-bots-lab/units/U10/log.md
+커밋 4개. 플랜의 점검 항목으로 리뷰 전에 스스로 점검해 주세요.

@@ -1,0 +1,6 @@
+단위: U08 (월 요약)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U08/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U08/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U08/log.md
+
+plan.md의 커밋 1개를 구현하고, 점검 항목으로 스스로 점검한 뒤 Reviewer에게 넘겨 주세요.

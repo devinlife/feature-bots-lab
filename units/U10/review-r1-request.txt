@@ -1,0 +1,10 @@
+단위: U10 (검색과 태그)
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u10
+기반: e74954951e92c5c386c06edc0c836448cc8ee30f
+검토 대상 HEAD: f34b00ba24a2cbe573b5129e59b859bbb1ca56e0
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U10/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U10/plan.md
+검증: 각 커밋에서 npm test를 실행했고 최종 99개가 통과했습니다. CLI에서 사용법 오류 44개와 데이터 보존을 확인했습니다.
+플랜과 달라진 점: showTransactions는 위치 인자를 돌려주는 대신, 옵션 파싱 직후 각 명령의 위치 인자 검증 콜백을 호출해 검색 조건을 받습니다. 잘못된 위치 인자가 있을 때 데이터를 읽거나 결과를 출력하기 전에 사용법 오류를 반환하기 위해서입니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U10/review-r1.json에 작성해 주세요.

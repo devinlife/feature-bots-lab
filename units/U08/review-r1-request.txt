@@ -1,0 +1,9 @@
+단위 U08 (월 요약)
+리뷰 1회차
+작업 공간 /Users/watson/orca/workspaces/gagyebu/u08
+기반 e74954951e92c5c386c06edc0c836448cc8ee30f
+검토 대상 HEAD 364eb41c7d29458d87983f262a48bba1cfda91a6
+요청 /Users/watson/dev-workspace/feature-bots-lab/units/U08/request.md
+플랜 /Users/watson/dev-workspace/feature-bots-lab/units/U08/plan.md
+npm test 96개 통과. 임시 데이터에서 add 후 summary 표와 JSON, 사용법 오류 종료 코드 2를 확인했습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U08/review-r1.json에 작성해 주세요.
