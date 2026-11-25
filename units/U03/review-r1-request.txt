@@ -1,0 +1,10 @@
+단위: U03 (거래 추가)
+회차: 1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u03
+기반: 9b0284b49e5ba188e521dd5ca4dc64f65cebe3f4
+검토 대상 HEAD: a3670f2ba189b4a9f242c66a5cf8975434635451
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U03/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U03/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U03/review-r1.json에 써 주세요.
+
+npm test 38개 통과. 플랜에 더해 동시 추가의 덮어쓰기를 막는 저장소 잠금, nextId 한도 검사, 분류와 메모 개행의 출력 이스케이프를 적용했습니다. 잠금이 겹친 실행은 종료 1을 받으며, 강제 종료 시 잠금 디렉터리가 남을 수 있습니다.

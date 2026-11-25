@@ -1,0 +1,25 @@
+단위: U03
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U03
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U03/request.md
+
+# 거래 추가
+
+## 요청
+
+`gagyebu add`로 거래 하나를 데이터 파일에 더한다. U02의 저장소 모듈을 쓴다.
+
+## 완료 조건
+
+- 사용법: `gagyebu add <금액> [--type expense|income] [--category <분류>] [--date YYYY-MM-DD] [--memo <글>] [--data <경로>]`
+- 기본값: `type`은 `expense`, `category`는 `기타`, `date`는 오늘(로컬 시간), `memo`는 빈 글, `tags`는 빈 배열, `account`는 `현금`.
+- 금액은 숫자만으로 된 양의 정수(이 단위에서는 쉼표·단위 표기 없음). 0, 음수, 소수, 숫자가 아닌 값은 사용법 오류(종료 2).
+- 날짜는 `YYYY-MM-DD`이고 실제로 있는 날이어야 한다(`2026-02-30` 거부). 틀리면 사용법 오류.
+- 모르는 옵션, 빠진 금액도 사용법 오류.
+- 거래의 `id`는 데이터의 `nextId`를 쓰고 `nextId`를 1 올린다.
+- 성공하면 stdout에 `추가했습니다: #<id> <날짜> <지출|수입> <금액 쉼표>원 <분류> <메모>` 한 줄, 종료 0.
+- `help` 명령 목록에 `add`가 보인다.
+- 테스트: CLI를 임시 데이터 파일로 돌려 저장 내용, 출력, id 증가, 각 오류의 종료 코드를 확인한다. 금액 쉼표 형식 함수는 따로 단위 테스트한다.
+
+## 범위 밖
+
+- 날짜·금액 입력 편의(`오늘`, `1만2천`), 분류 검증, 계좌 관리(뒤 단위)

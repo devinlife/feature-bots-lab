@@ -20,3 +20,11 @@ U01에서 리뷰가 같은 종류의 문제(인자·옵션을 무시하는 분�
 U02의 r1은 minor 4건뿐이었는데 Implementer가 minor를 고친 뒤 r2를 요청했다(리뷰 한 회차 낭비).
 
 - Implementer: minor만 고쳤으면 다시 리뷰하지 않고 `npm test` 뒤 합친다.
+
+## v4 (U03 중)
+
+U03에서 Implementer(Codex)가 플랜에 없는 저장소 잠금·nextId 한도 검사를 더했고, Reviewer는 잠금의 결함을 고치라는 major 2건을 냈다(범위 밖 코드를 더 단단히 만드는 쪽으로 흐름).
+
+- Implementer: 플랜에 없는 방어 코드를 더하지 않는다. 필요해 보이면 result.md "제안"에 적는다.
+- Reviewer: 요청·플랜 밖 기능·방어 코드는 고치라고 하지 않고 빼라고 지적한다(major).
+- owner 개입: U03 대화에 잠금을 빼라고 알렸다.

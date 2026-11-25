@@ -1,0 +1,5 @@
+단위: U03 (거래 추가)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U03/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U03/plan.md (커밋 2개, 점검 항목 포함)
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U03/log.md
+프로젝트: /Users/watson/dev-workspace/gagyebu (main, 기준 9b0284b)
