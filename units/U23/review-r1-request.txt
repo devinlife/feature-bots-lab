@@ -1,0 +1,10 @@
+단위: U23
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u23
+기반: 2f8f2f137176b48daeb0afc693ecd0108ad1684f
+검토 대상 HEAD: ce62b3aa9c9df8a6741a63bbd43b16b28c41d0f3
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U23/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U23/plan.md
+검증: 세 커밋에서 각각 npm test 통과, 최종 186개 통과. 임시 데이터로 CLI 오류·기간 기본값·시간대 차이·텍스트 출력 직접 점검.
+날짜 산술은 UTC 자정 ISO 문자열을 사용해 0000~0099년이 입력 그대로 계산되도록 했습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U23/review-r1.json에 써 주세요.

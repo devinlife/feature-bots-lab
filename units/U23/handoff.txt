@@ -1,0 +1,6 @@
+단위: U23
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U23/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U23/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U23/log.md
+
+플랜의 커밋 3개를 순서대로 구현하고, 리뷰 전에 플랜의 점검 항목으로 스스로 점검하세요.

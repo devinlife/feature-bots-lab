@@ -1,0 +1,5 @@
+단위: U12 (CSV 가져오기)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U12/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U12/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U12/log.md
+커밋 3개. 플랜의 점검 항목으로 리뷰 전에 스스로 점검하세요.
