@@ -1,0 +1,13 @@
+단위: U29
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u29
+기반 (git merge-base main HEAD): cc53ee498e733500c6e122f6bbaff83a9a114170
+검토 대상 HEAD: e763621a83cf838a23e72a9caa4c13b1c683dc83
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U29/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U29/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U29/review-r1.json
+앞 회차 HEAD: 70b93234a3ba3ab684734dfec2a5cbb34cef6d21
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U29/review-r2.json 에 써 주세요.
+
+r1 반영: 손상 원본을 COPYFILE_EXCL로 먼저 복사하고 기존 원자적 쓰기로 교체합니다. 백업과 복원에서 이름 충돌 처리와 복사를 공용으로 썼습니다. 디렉터리 검사 없이 복사 자체가 실패하므로 디렉터리가 제자리에 남습니다. 실패 문구는 '깨진 데이터 파일을 보존할 수 없습니다'입니다. '읽을 수 없음' 문구를 공용으로 옮겼고 backup·undo도 dataPath를 씁니다.
+검증: npm test 329개 통과. ENOSPC 재현 테스트에서 원본·사본 바이트 보존과 이력 미생성을 확인했고 손상 데이터 복원·요약·인자 오류 CLI 점검을 다시 통과했습니다.
