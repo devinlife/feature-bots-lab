@@ -1,0 +1,11 @@
+단위: U26
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u26
+기반: 4855e23b9484f48c4dd1e4ff9bcf834032188229
+검토 대상 HEAD: fbe224ecdd4a7d6599c3d3813fbe6dfb86fe95dc
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U26/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U26/plan.md
+결과 파일: /Users/watson/dev-workspace/feature-bots-lab/units/U26/review-r1.json
+npm test 155개 통과. 별도 CLI 점검으로 사용법 오류 82건과 처리 오류 10건의 종료 코드와 전체 오류 출력을 확인했습니다. 내보내기는 직접 경로·심볼릭 링크·하드 링크를 각각 --force 유무로 확인했고, 데이터 파일의 바이트가 보존됐습니다.
+플랜과 다른 점: 내보내기는 입력 데이터 파일이 없어도 기존 동작을 유지하도록 입력 파일 stat에도 throwIfNoEntry: false를 사용합니다. add에는 이미 있던 기준일 테스트를 새 오류 계약에 맞춰 갱신했습니다.
+critical·major·minor 지적을 포함한 리뷰 결과를 위 JSON 파일에 써 주세요.

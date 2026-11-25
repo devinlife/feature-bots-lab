@@ -1,0 +1,5 @@
+{"findings":[
+{"severity":"minor","file":"src/commands/export.js:50","text":"(보류됨) 데이터 파일이 아직 없으면 같은 파일 검사가 걸리지 않아 `export --data new.json --out new.json`(또는 없는 데이터 경로를 가리키는 링크에 `--force`)이 데이터 경로에 CSV를 만들고, 이후 명령이 `JSON 형식이 잘못되었습니다`로 실패합니다. 잃는 데이터는 없고 드문 조합입니다. 고친다면 `path.resolve(out) === filePath`도 같은 오류로 거부하면 됩니다(직접 경로만 막음). 남길지는 owner 판단입니다.","previous":3},
+{"severity":"minor","file":"src/format.js:21","text":"(보류됨) 영문 끝 글자 규칙은 요청의 '읽는 소리 기준'과 일부 어긋나 `--type`, `--out`, `--file`이 모두 `는`이 됩니다. 지금 동적 호출 자리는 모두 맞고 `ponytail:` 주석에 한계가 적혀 있어 현재 출력은 틀리지 않습니다. 플랜대로 둘지 owner가 보면 됩니다.","previous":4},
+{"severity":"minor","file":"test/format.test.js:7","text":"조사 함수 표에 `m`으로 끝나는 영문 사례가 없어 `src/format.js:23`의 정규식에서 `m`을 빼도 통과합니다. 지금 동적 호출 자리에는 `m`으로 끝나는 말이 없습니다. `--confirm`+`은/는`(→`--confirm은`) 같은 한 줄을 더하면 됩니다.","previous":null}
+]}

@@ -1,0 +1,5 @@
+단위: U17 (터미널 막대 차트)
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U17/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U17/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U17/log.md
+커밋 3개: 공용 renderBars·parseChartOptions → summary --chart → report --chart. 리뷰 전에 plan.md의 점검 항목으로 스스로 점검한다.

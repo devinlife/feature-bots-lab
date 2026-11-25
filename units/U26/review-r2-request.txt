@@ -1,0 +1,13 @@
+단위: U26
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u26
+기반: 4855e23b9484f48c4dd1e4ff9bcf834032188229
+검토 대상 HEAD: 004bc8a6571539af25eea11503f2996e12923287
+앞 회차 HEAD: fbe224ecdd4a7d6599c3d3813fbe6dfb86fe95dc
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U26/review-r1.json
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U26/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U26/plan.md
+결과 파일: /Users/watson/dev-workspace/feature-bots-lab/units/U26/review-r2.json
+r1 major 두 건을 보완했습니다. --tool의 은/는과 숫자 0~9의 이/가 및 으로/로를 검사합니다. budget --help와 category --help에서 남는 인자와 모르는 옵션의 전체 오류 출력을 비교합니다. help와 --version의 같은 분기는 기존 테스트가 확인합니다.
+r1 minor 중 사용법 오류 검사는 공용 assertUsageError로 모았습니다. 없는 데이터 파일 경로에 대한 내보내기와 영문 끝 철자 규칙은 플랜 범위에 맞춰 보류합니다.
+npm test 155개 통과. 임시 복사본의 잘못된 조사 구현 7개와 도움말 오류 분기 4개를 테스트가 모두 검출했습니다. 리뷰 결과를 위 JSON 파일에 써 주세요.

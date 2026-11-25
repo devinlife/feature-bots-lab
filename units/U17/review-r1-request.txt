@@ -1,0 +1,10 @@
+단위: U17 (터미널 막대 차트)
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u17
+기반(git merge-base main HEAD): 7311bbe0a7b5595bd6790749dbb4c25d6d5f3328
+검토 대상 HEAD: f7d4b8254c3890ecde8cdd7b97f05eeec587e457
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U17/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U17/plan.md
+검증: 커밋마다 npm test 통과, 최종 171개 통과. 두 명령의 옵션 오류(종료 2), 폭 경계(10·120), TTY·파이프·NO_COLOR 출력 일치, ANSI 및 줄 끝 공백 없음 확인.
+구현 세부 변경: 분류가 많은 데이터에서도 함수 인자 개수 제한에 걸리지 않도록 renderBars의 최댓값을 배열 순회로 구했습니다.
+결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U17/review-r1.json에 써 주세요.
