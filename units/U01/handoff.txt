@@ -1,0 +1,7 @@
+단위: U01
+단위 폴더: /Users/watson/dev-workspace/feature-bots-lab/units/U01
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U01/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U01/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U01/log.md
+
+plan.md의 커밋 2개를 차례로 구현해 주세요. 프로젝트: /Users/watson/dev-workspace/gagyebu (main, 작업 공간에서 구현)

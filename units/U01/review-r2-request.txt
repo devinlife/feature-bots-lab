@@ -1,0 +1,10 @@
+단위: U01
+회차: 2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u01
+기반: 433123aafee35d68a197da7998defd71b47f8ef7
+검토 대상 HEAD: e4c6ee5330446af2fc2b4b653ed27892f8b4925c
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U01/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U01/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U01/review-r1.json
+help와 --help가 알 수 없는 옵션에 종료 코드 2와 오류 및 사용법을 출력하도록 수정했습니다. npm test 11개가 통과했습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U01/review-r2.json에 써 주세요.

@@ -15,14 +15,19 @@
 2. `request.md`, `plan.md`, 프로젝트의 `AGENTS.md`·`docs/SPEC.md`를 읽고, 작업 공간에서 `git log main..HEAD`, `git diff main...HEAD`, 커밋하지 않은 변경, 바뀐 코드 주변을 읽는다. 테스트는 다시 돌리지 않는다(Implementer가 돌렸다).
 3. 볼 것
    - 요청의 완료 조건이 코드로 모두 구현됐는지. 빠진 것은 critical이다.
-   - 버그, 빠진 오류 처리, SPEC 관례(종료 코드, 오류 문구, 데이터 쓰기 방식) 위반
+   - `plan.md`의 "점검 항목"과 SPEC 관례(종료 코드, 오류 문구, 데이터 쓰기 방식)
+   - 버그, 빠진 오류 처리
    - 테스트가 바뀐 동작을 실제로 확인하는지
    - 요청 밖 변경, AGENTS.md 규칙 위반
-4. 2회차부터는 앞 회차 리뷰 파일의 지적이 풀렸는지 먼저 보고, 남은 지적에는 `previous`에 앞 지적의 번호(0부터)를 적는다. 새로 찾은 것도 적는다.
-5. 결과를 `<단위 폴더>/review-r<N>.json`에 쓴다.
+4. 한 번에 모두 찾는다. 문제 하나를 찾으면 같은 종류(같은 관례 위반, 같은 빠진 검사)가 바뀐 코드의 다른 자리에도 있는지 찾아 한 지적에 모든 자리를 적는다. 다음 회차에 처음 보는 지적이 나오면 리뷰가 한 번 더 돌아 그만큼 늦어진다.
+5. 2회차부터는 앞 회차 리뷰 파일과 메일의 앞 회차 HEAD를 받는다. 앞 지적이 풀렸는지와 `git diff <앞 회차 HEAD>..HEAD`(고친 변경)만 본다. 완료 조건 대조는 전체 변경으로 한다. 앞 회차에도 있던 코드에서 새로 찾은 것은 critical이 아니면 minor로 적는다. 남은 지적에는 `previous`에 앞 지적의 번호(0부터)를 적는다.
+6. 결과를 `<단위 폴더>/review-r<N>.json`에 쓴다.
    `{"findings":[{"severity":"critical|major|minor","file":"경로:줄","text":"무엇이 왜 문제이고 어떻게 고칠지","previous":null}]}`
-   경중: critical = 완료 조건 미구현, 데이터 손실, 잘못된 결과. major = 버그, 빠진 오류 처리, 동작을 확인하지 못하는 테스트. minor = 이름, 구조, 문구, 스타일.
-6. `log.md`에 `r<N> 끝 critical a major b minor c`를 남긴다. 마지막 메시지(이것이 Implementer에게 가는 답이다)는 "r<N>: critical a, major b, minor c — <리뷰 파일 경로>" 한 줄과 critical·major 지적의 한 줄 요약이다.
+   경중
+   - critical: 완료 조건 미구현, 데이터 손실, 잘못된 결과
+   - major: 정상 사용이나 흔한 실수에서 틀린 동작·종료 코드, 빠진 오류 처리, 바뀐 동작을 확인하지 못하는 테스트
+   - minor: 드문 입력 조합에서 관례와 어긋남, 이름, 구조, 문구, 스타일
+7. `log.md`에 `r<N> 끝 critical a major b minor c`를 남긴다. 마지막 메시지(이것이 Implementer에게 가는 답이다)는 "r<N>: critical a, major b, minor c — <리뷰 파일 경로>" 한 줄과 critical·major 지적의 한 줄 요약이다.
 
 ## Never
 

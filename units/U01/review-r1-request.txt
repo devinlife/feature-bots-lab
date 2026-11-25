@@ -1,0 +1,8 @@
+단위: U01
+회차: 1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u01
+기반: 433123aafee35d68a197da7998defd71b47f8ef7
+검토 대상 HEAD: 0a1e6ce68685eb4bb5a3f004dd2386abc3617935
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U01/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U01/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U01/review-r1.json에 써 주세요.

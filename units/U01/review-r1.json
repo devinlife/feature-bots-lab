@@ -1,0 +1,1 @@
+{"findings":[{"severity":"major","file":"src/commands/help.js:3","text":"help의 run이 argv를 무시해 `gagyebu help --nope`(`gagyebu --help --nope`도 같은 경로)가 오류 없이 종료 0이다. SPEC 관례는 모르는 옵션을 사용법 오류(종료 2, stderr `오류: …` 한 줄과 사용법 한 줄)로 정한다. help에서 `parseOptions(argv, { flags: ['help'] })`를 부르고 error가 있으면 `오류: ${error}`와 help 사용법 한 줄을 stderr에 쓰고 2를 돌려주며, 자식 프로세스 테스트를 더한다.","previous":null}]}
