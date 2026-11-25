@@ -1,0 +1,4 @@
+{"findings":[
+{"severity":"minor","file":"src/recurring.js:8","text":"(owner 확인용, 수정 요청 아님) 요청 밖 한도 검사(`다음 반복 규칙 번호를 저장할 수 없습니다`, test/recurring.test.js:142)가 남아 있다. Implementer는 데이터 손실 방지를 이유로 유지했다. 데이터 파일 보호 예외에 해당해 빼라고 하지 않으며, 남길지는 owner가 정한다.","previous":0},
+{"severity":"minor","file":"src/recurring.js:25","text":"검토 대상의 기반(fe1dd84) 뒤로 main이 8c32714까지 나아갔고, main의 src/input.js:99에 공용 `monthEnd(month)`가 생겼다. `ruleDate`의 말일 계산(26~29행)이 이것과 같다. 다시 리베이스할 때 `monthEnd`의 날짜(`slice(8)`)와 `day` 중 작은 값을 쓰도록 바꾼다. 같은 리베이스에서 test/input.test.js import와 파일 안 테스트 블록이 충돌하므로 main의 monthEnd·shiftMonth 테스트와 U15의 parseMonth·parseEntryOptions 테스트를 모두 살린다.","previous":null}
+]}
