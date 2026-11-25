@@ -1,0 +1,8 @@
+{"findings":[
+{"severity":"major","file":"test/server.test.js:390","text":"Origin 403 테스트가 `http://evil.example` 하나뿐이라, 포트를 보지 않거나 접두어만 보는 틀린 구현(예: `origin.startsWith('http://127.0.0.1')`)도 통과한다. 요청은 `http://127.0.0.1:<포트>`와 정확히 같지 않으면 403이다. 맞는 토큰을 담은 본문으로 다른 포트(`http://127.0.0.1:1`)와 `http://localhost:<포트>`의 403·저장 없음을 확인하는 경우를 더한다.","previous":null},
+{"severity":"minor","file":"src/web.js:129","text":"기본 계좌 `현금`을 지운 데이터(`account rm 현금`)에서는 처음 연 폼의 계좌 칸에 등록되지 않은 `현금`이 선택 불가 항목으로 선택되어 보인다. 분류(src/web.js:128)처럼 `accounts.includes(DEFAULT_ACCOUNT)`일 때만 기본값으로 두고 아니면 빈 선택으로 한다.","previous":null},
+{"severity":"minor","file":"src/server.js:138","text":"`data.transactions.push(transaction); data.nextId += 1;`이 src/commands/add.js:33-34, src/commands/transfer.js:40-41에 이어 세 번째 복사다(AGENTS.md: 두 번째로 필요해지면 공용으로 뺀다). src/transaction.js에 거래를 붙이고 nextId를 올리는 함수를 두고 세 곳이 쓴다.","previous":null},
+{"severity":"minor","file":"src/server.js:51","text":"같은 파일의 `queryMonth`(src/server.js:31-34)가 하는 `parseMonth(x ?? currentMonth())`를 src/server.js:51과 src/server.js:113에 다시 썼다. 값을 받아 달을 돌려주는 작은 함수 하나를 두고 세 곳이 쓴다.","previous":null},
+{"severity":"minor","file":"src/transaction.js:51","text":"문구 `금액이 없습니다`가 src/input.js:210(`parseAmountArgument`)과 두 곳이 되었고, src/commands/add.js:25-26은 `requireSingleArgument`(src/input.js:199-207)의 남는 인자 검사를 다시 쓴다. 문구와 검사를 src/input.js에서 내보내 같이 쓴다.","previous":null},
+{"severity":"minor","file":"test/input.test.js:8","text":"`parseEntryOptions`를 src/transaction.js로 옮겼는데(플랜에 없는 이동, AGENTS.md는 입력 파싱을 src/input.js에 둔다) 그 테스트는 test/input.test.js에 남아 transaction.js를 가져온다. 옮긴 채로 두면 테스트도 test/transaction.test.js로 옮긴다. import 주변의 불필요한 빈 줄(test/input.test.js:9-10, test/web.test.js:4)도 지운다.","previous":null}
+]}

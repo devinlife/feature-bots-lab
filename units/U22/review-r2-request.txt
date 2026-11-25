@@ -1,0 +1,13 @@
+단위: U22
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u22
+기반: d17010758700289e3f30a5db7aa9086d3a3ae1b0
+검토 대상 HEAD: bd69c10015b63dccce2a96bf20cd0a231d404733
+앞 회차 HEAD: 61ec57eb833b15c096603ab06a5f16559cb2bf17
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U22/review-r1.json
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U22/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U22/plan.md
+유효한 토큰을 보낸 다른 포트 및 localhost 요청 각각에서 403, 파일 원본 유지, 빈 undo 이력을 확인합니다.
+minor 5건도 반영했습니다. 기본 계좌가 없을 때 빈 선택을 표시하고, 거래 추가·월 해석·금액 인자 검사를 공용으로 정리하고, 옮긴 함수의 테스트도 함께 옮겼습니다.
+npm test 312개 통과.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U22/review-r2.json 에 써 주세요.

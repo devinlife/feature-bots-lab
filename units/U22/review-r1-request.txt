@@ -1,0 +1,12 @@
+단위: U22
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u22
+기반: d17010758700289e3f30a5db7aa9086d3a3ae1b0
+검토 대상 HEAD: 61ec57eb833b15c096603ab06a5f16559cb2bf17
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U22/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U22/plan.md
+커밋 3개를 구현했습니다. npm test 310개 통과. CLI add 오류 8건의 종료 코드와 출력을 main과 비교했습니다.
+기존 공용 parseEntryOptions를 거래 모듈로 옮겨 반복 거래에서도 재사용합니다. 날짜·태그·데이터 옵션 검사 순서는 플랜에 적힌 변경을 따릅니다.
+등록되지 않은 선택값은 선택할 수 없는 항목으로 표시합니다. 잘못된 날짜 문자열은 HTML value와 오류 문구에 남으며, 브라우저 날짜 입력은 달력에 없는 값을 표시할 수 없습니다.
+브라우저 창에 접근할 수 없어 CLI serve를 띄운 뒤 실제 HTTP로 폼 제출, 303, 알림 및 CLI undo를 확인했습니다.
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U22/review-r1.json 에 써 주세요.
