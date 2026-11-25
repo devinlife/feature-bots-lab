@@ -1,0 +1,18 @@
+단위: U24
+회차: r1
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u24
+기반: bd69c10015b63dccce2a96bf20cd0a231d404733
+검토 대상 HEAD: 6615674f150ea68f1a8cb097b739074667421357
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U24/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U24/plan.md
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U24/review-r1.json에 써 주세요.
+
+자체 점검
+- README의 7개 절과 help 목록·순서·설명 및 표 옵션을 대조했고 빠른 시작 8개를 빈 임시 데이터로 실행했습니다. 모든 명령이 --help에서 종료 0을 반환했습니다.
+- 끝-끝 시험에서 집계 4종의 JSON 값, CSV 가져오기 전후 월 요약 일치, 가져오기 되돌리기, 백업 복원 전후 거래와 월 요약 일치를 확인했습니다.
+- 세 커밋에서 각각 npm test를 통과했고 마지막 실행은 315개 통과입니다. src 변경이 없고 작업 공간은 깨끗합니다.
+- 플랜에 적힌 대상 계좌 외에 동일한 식비 예산도 대상에 먼저 설정했습니다. CSV는 거래만 담고 summary JSON에는 예산이 포함되어 월 요약 전체를 대조하려면 두 파일의 예산이 같아야 합니다.
+
+이체와 CSV 왕복 공백
+
+내보낸 CSV 이체 행에는 받는 계좌가 없으며 import는 이체 행이 있으면 파일 전체를 거부합니다. 직접 재현했습니다. 끝-끝 시험은 3월 1일 이체를 잔액과 백업 복원에 포함하고, 3월 2일부터의 수입·지출 4건을 CSV로 왕복합니다.

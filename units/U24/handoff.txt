@@ -1,0 +1,6 @@
+단위: U24
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U24/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U24/plan.md
+시간 기록: /Users/watson/dev-workspace/feature-bots-lab/units/U24/log.md
+
+플랜의 커밋 3개를 구현하고 점검 항목으로 스스로 점검한 뒤 리뷰로 넘겨 주세요. 정한 것의 "이체와 CSV 왕복" 공백은 보고에 따로 적어 주세요.

@@ -1,0 +1,16 @@
+단위: U24
+회차: r2
+작업 공간: /Users/watson/orca/workspaces/gagyebu/u24
+기반: bd69c10015b63dccce2a96bf20cd0a231d404733
+검토 대상 HEAD: bcbb28d4b43de5129ba12912a8635240b191ce88
+앞 회차 HEAD: 6615674f150ea68f1a8cb097b739074667421357
+요청: /Users/watson/dev-workspace/feature-bots-lab/units/U24/request.md
+플랜: /Users/watson/dev-workspace/feature-bots-lab/units/U24/plan.md
+앞 회차 리뷰: /Users/watson/dev-workspace/feature-bots-lab/units/U24/review-r1.json
+리뷰 결과를 /Users/watson/dev-workspace/feature-bots-lab/units/U24/review-r2.json에 써 주세요.
+
+r1 수정 및 확인
+- 모든 명령의 도움말 시험과 같은 방식으로 실행되던 기존 serve·stats 도움말 시험을 임시 데이터 경로에서 실행합니다. serve 도움말이 서버를 띄우는 회귀도 시험이 무한 대기하지 않도록 하위 프로세스에 5초 제한을 뒀습니다.
+- README의 help 행 옵션을 비우고, 이체 행이 있는 CSV 전체가 거부된다는 점과 가져오기 전에 계좌·분류를 등록해야 한다는 점을 적었습니다.
+- balance의 출력 확인 함수를 test/helpers.js로 옮겨 e2e에서 재사용합니다.
+- npm test 315개 통과, src 변경 없음, 작업 공간 깨끗함을 확인했습니다.
